@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="940" viewBox="0 0 1000 940">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+<rect width="100%" height="100%" rx="24" fill="#f8fafc"/>
+<style>.t{font-family:Tahoma,Arial,sans-serif;font-size:25px;fill:#172554;text-anchor:middle;dominant-baseline:middle}.small{font-size:21px}.line{fill:none;stroke:#334155;stroke-width:3;marker-end:url(#arrow)}.term{fill:#dbeafe;stroke:#2563eb;stroke-width:3}.io{fill:#dcfce7;stroke:#16a34a;stroke-width:3}.dec{fill:#ffedd5;stroke:#ea580c;stroke-width:3}.out{fill:#ede9fe;stroke:#7c3aed;stroke-width:3}.lbl{font:20px Tahoma,Arial;fill:#0f172a}</style>
+<rect class="term" x="390" y="35" width="220" height="65" rx="32"/><text class="t" x="500" y="68">شروع</text>
+<path class="line" d="M500 100 V145"/>
+<polygon class="io" points="350,145 650,145 620,225 320,225"/><text class="t small" x="485" y="185">دریافت نمره دانش‌آموز</text>
+<path class="line" d="M485 225 V280"/>
+<polygon class="dec" points="485,280 650,360 485,440 320,360"/><text class="t small" x="485" y="360">آیا نمره بیشتر از ۱۰ است؟</text>
+<path class="line" d="M320 360 H160 V490"/><text class="lbl" x="235" y="342">بله</text>
+<rect class="out" x="45" y="490" width="230" height="75" rx="12"/><text class="t small" x="160" y="528">نمایش: قبول است</text>
+<path class="line" d="M650 360 H800 V465"/><text class="lbl" x="720" y="342">خیر</text>
+<polygon class="dec" points="800,465 950,535 800,605 650,535"/><text class="t small" x="800" y="535">آیا نمره کمتر از ۱۰ است؟</text>
+<path class="line" d="M650 535 H500 V660"/><text class="lbl" x="565" y="515">بله</text>
+<rect class="out" x="385" y="660" width="230" height="75" rx="12"/><text class="t small" x="500" y="698">نمایش: مردود است</text>
+<path class="line" d="M950 535 H965 V770 H800"/><text class="lbl" x="915" y="515">خیر</text>
+<rect class="out" x="680" y="770" width="260" height="75" rx="12"/><text class="t small" x="810" y="808">نمایش: نمره دقیقاً ۱۰</text>
+<path class="line" d="M160 565 V880 H500 V900"/><path class="line" d="M500 735 V900"/><path class="line" d="M810 845 V880 H500"/>
+<rect class="term" x="390" y="900" width="220" height="30" rx="15"/><text class="t small" x="500" y="915">پایان</text>
+</svg>
